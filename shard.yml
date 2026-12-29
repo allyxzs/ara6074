@@ -1,0 +1,10 @@
+name: ara6074
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Neighborhood Health Guide — Guide to the city's public health services (ARA 6074, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6074:
+    main: src/main.cr
